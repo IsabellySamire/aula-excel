@@ -1,2 +1,3 @@
 # aula-excel
 Este repositório é para praticar as habilidades no excel.
+A "Lavy Loop"é uma empresa de crochê que busca entregar conforto e satisfação entre os funcionários e consumidores. Para evitar problemas futuros, é necessário fazer o monitoramento contínuo dos produtos, utilizando: funcionários, materiais e produtos. Para os funcionários é preciso do nome completo, número de cadastro, horário do turno e habilidade. Para materiais, seria necessário a marca do produto, número da cor da linha, preço, utilização e o peso. Produtos seria através da quantidade disponível, preço, encomendas e tamanhos. 
